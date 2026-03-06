@@ -1,0 +1,2 @@
+-- Baseline migration script
+-- The actual schema will be designed and implemented in Phase 2
