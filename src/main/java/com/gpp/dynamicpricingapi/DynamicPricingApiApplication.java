@@ -1,4 +1,4 @@
-package com.gpp.dynamic_pricing_api;
+package com.gpp.dynamicpricingapi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
