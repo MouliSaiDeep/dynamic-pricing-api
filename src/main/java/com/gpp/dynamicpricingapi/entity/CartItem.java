@@ -51,4 +51,18 @@ public class CartItem {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public CartItemStatus getStatus() { return this.status; }
+    public OffsetDateTime getExpiresAt() { return this.expiresAt; }
+    public Variant getVariant() { return this.variant; }
+    public Integer getQuantity() { return this.quantity; }
+    public void setStatus(CartItemStatus status) { this.status = status; }
+    public BigDecimal getSnapshottedPrice() { return this.snapshottedPrice; }
+    public UUID getId() { return this.id; }
+
+    public void setCart(Cart cart) { this.cart = cart; }
+    public void setVariant(Variant variant) { this.variant = variant; }
+    public void setQuantity(Integer quantity) { this.quantity = quantity; }
+    public void setSnapshottedPrice(BigDecimal snapshottedPrice) { this.snapshottedPrice = snapshottedPrice; }
+    public void setExpiresAt(OffsetDateTime expiresAt) { this.expiresAt = expiresAt; }
 }

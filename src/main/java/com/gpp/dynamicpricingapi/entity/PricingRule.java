@@ -55,4 +55,21 @@ public class PricingRule {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public Integer getPriority() { return this.priority; }
+    public Boolean getActive() { return this.active; }
+    public String getName() { return this.name; }
+    public BigDecimal getDiscountAmount() { return this.discountAmount; }
+    public String getDiscountType() { return this.discountType; }
+    public Map<String, Object> getConditions() { return this.conditions; }
+    public String getRuleType() { return this.ruleType; }
+
+    public void setName(String name) { this.name = name; }
+    public void setDescription(String description) { this.description = description; }
+    public void setRuleType(String ruleType) { this.ruleType = ruleType; }
+    public void setConditions(Map<String, Object> conditions) { this.conditions = conditions; }
+    public void setDiscountType(String discountType) { this.discountType = discountType; }
+    public void setDiscountAmount(BigDecimal discountAmount) { this.discountAmount = discountAmount; }
+    public void setPriority(Integer priority) { this.priority = priority; }
+    public void setActive(Boolean active) { this.active = active; }
 }

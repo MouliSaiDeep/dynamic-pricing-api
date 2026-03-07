@@ -37,4 +37,11 @@ public class Cart {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public List<CartItem> getItems() { return this.items; }
+    public UUID getId() { return this.id; }
+    public UUID getUserId() { return this.userId; }
+
+    public void setId(UUID id) { this.id = id; }
+    public void setUserId(UUID userId) { this.userId = userId; }
 }

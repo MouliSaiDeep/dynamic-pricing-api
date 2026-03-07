@@ -41,4 +41,7 @@ public class Category {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public UUID getId() { return this.id; }
+    public String getName() { return this.name; }
 }

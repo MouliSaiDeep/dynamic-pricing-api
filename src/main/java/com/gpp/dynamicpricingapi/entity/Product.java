@@ -51,4 +51,18 @@ public class Product {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public String getDescription() { return this.description; }
+    public BigDecimal getBasePrice() { return this.basePrice; }
+    public String getStatus() { return this.status; }
+    public UUID getId() { return this.id; }
+    public String getName() { return this.name; }
+    public Category getCategory() { return this.category; }
+    public List<Variant> getVariants() { return this.variants; }
+
+    public void setName(String name) { this.name = name; }
+    public void setDescription(String description) { this.description = description; }
+    public void setBasePrice(BigDecimal basePrice) { this.basePrice = basePrice; }
+    public void setStatus(String status) { this.status = status; }
+    public void setCategory(Category category) { this.category = category; }
 }

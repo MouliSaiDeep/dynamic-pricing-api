@@ -43,4 +43,13 @@ public class Variant {
     @UpdateTimestamp
     @Column(name = "updated_at")
     private OffsetDateTime updatedAt;
+
+    public UUID getId() { return this.id; }
+    public String getSku() { return this.sku; }
+    public BigDecimal getPriceAdjustment() { return this.priceAdjustment; }
+    public Product getProduct() { return this.product; }
+
+    public void setProduct(Product product) { this.product = product; }
+    public void setSku(String sku) { this.sku = sku; }
+    public void setPriceAdjustment(BigDecimal priceAdjustment) { this.priceAdjustment = priceAdjustment; }
 }

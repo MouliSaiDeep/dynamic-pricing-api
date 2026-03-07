@@ -2,9 +2,9 @@ spring:
   application:
     name: dynamic-pricing-api
   datasource:
-    url: jdbc:postgresql://localhost:5432/dynamic_pricing_db
-    username: gpp_user
-    password: gpp_password
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:dynamic_pricing_db}
+    username: ${DB_USER:gpp_user}
+    password: ${DB_PASSWORD:gpp_password}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
@@ -18,7 +18,7 @@ spring:
     locations: classpath:db/migration
 
 server:
-  port: 8080
+  port: ${SERVER_PORT:8080}
 
 springdoc:
   api-docs:

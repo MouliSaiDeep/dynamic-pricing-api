@@ -48,4 +48,10 @@ public class Inventory {
         }
         return stockQuantity - reservedQuantity;
     }
+
+    public Integer getReservedQuantity() { return this.reservedQuantity; }
+    public void setReservedQuantity(Integer reservedQuantity) { this.reservedQuantity = reservedQuantity; }
+    public Integer getStockQuantity() { return this.stockQuantity; }
+    public void setStockQuantity(Integer stockQuantity) { this.stockQuantity = stockQuantity; }
+    public void setVariant(Variant variant) { this.variant = variant; }
 }
