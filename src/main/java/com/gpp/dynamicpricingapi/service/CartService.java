@@ -111,7 +111,7 @@ public class CartService {
             )).collect(Collectors.toList());
             
         BigDecimal totalPrice = items.stream()
-            .filter(i -> i.status() == CartItemStatus.RESERVED)
+            .filter(i -> i.status() == CartItemStatus.RESERVED || i.status() == CartItemStatus.PURCHASED)
             .map(CartItemResponseDTO::snapshottedPrice)
             .reduce(BigDecimal.ZERO, BigDecimal::add);
 
