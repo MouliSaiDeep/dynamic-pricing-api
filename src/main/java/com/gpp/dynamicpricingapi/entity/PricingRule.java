@@ -65,7 +65,6 @@ public class PricingRule {
     public String getRuleType() { return this.ruleType; }
 
     public void setName(String name) { this.name = name; }
-    public void setDescription(String description) { this.description = description; }
     public void setRuleType(String ruleType) { this.ruleType = ruleType; }
     public void setConditions(Map<String, Object> conditions) { this.conditions = conditions; }
     public void setDiscountType(String discountType) { this.discountType = discountType; }

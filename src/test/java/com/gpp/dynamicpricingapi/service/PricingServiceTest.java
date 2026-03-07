@@ -51,7 +51,7 @@ class PricingServiceTest {
     @Test
     void calculatePrice_WithNoRules_ReturnsBasePricePlusAdjustment() {
         when(variantRepository.findById(testVariant.getId())).thenReturn(Optional.of(testVariant));
-        when(pricingRuleRepository.findAllByActiveTrueOrderByPriorityAsc()).thenReturn(new ArrayList<>());
+        when(pricingRuleRepository.findAll()).thenReturn(new ArrayList<>());
 
         PriceCalculationResponseDTO result = pricingService.calculatePrice(testVariant.getId(), 1, null, null);
 
@@ -67,10 +67,10 @@ class PricingServiceTest {
         rule.setRuleType("PROMO_CODE");
         rule.setDiscountType("PERCENTAGE");
         rule.setDiscountAmount(new BigDecimal("10.00"));
-        rule.setConditions(Map.of("promoCode", "SAVE10"));
+        rule.setConditions(Map.of("code", "SAVE10"));
 
         when(variantRepository.findById(testVariant.getId())).thenReturn(Optional.of(testVariant));
-        when(pricingRuleRepository.findAllByActiveTrueOrderByPriorityAsc()).thenReturn(Collections.singletonList(rule));
+        when(pricingRuleRepository.findAll()).thenReturn(Collections.singletonList(rule));
 
         PriceCalculationResponseDTO result = pricingService.calculatePrice(testVariant.getId(), 1, null, "SAVE10");
 

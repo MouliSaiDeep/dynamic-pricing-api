@@ -55,6 +55,7 @@ public class ProductService {
                 variant.setPriceAdjustment(variantDTO.priceAdjustment());
                 
                 variant = variantRepository.save(variant);
+                product.getVariants().add(variant);
 
                 Inventory inventory = new Inventory();
                 inventory.setVariant(variant);

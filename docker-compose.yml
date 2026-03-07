@@ -1,5 +1,21 @@
 version: "3.8"
 services:
+  app:
+    build: .
+    container_name: dynamic_pricing_app
+    ports:
+      - "8080:8080"
+    environment:
+      - SERVER_PORT=8080
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_NAME=dynamic_pricing_db
+      - DB_USER=gpp_user
+      - DB_PASSWORD=gpp_password
+    depends_on:
+      postgres:
+        condition: service_started
+
   postgres:
     image: postgres:15-alpine
     container_name: dynamic_pricing_db

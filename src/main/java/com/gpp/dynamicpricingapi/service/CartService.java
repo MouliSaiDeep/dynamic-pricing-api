@@ -64,6 +64,7 @@ public class CartService {
         item.setExpiresAt(OffsetDateTime.now().plusMinutes(15));
 
         cartItemRepository.save(item);
+        cart.getItems().add(item);
 
         return getCart(userId);
     }

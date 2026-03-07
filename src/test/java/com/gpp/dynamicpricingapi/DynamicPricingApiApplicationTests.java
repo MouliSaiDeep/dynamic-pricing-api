@@ -1,9 +1,11 @@
-package com.gpp.dynamic_pricing_api;
+package com.gpp.dynamicpricingapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.ActiveProfiles;
 
 @SpringBootTest
+@ActiveProfiles("test")
 class DynamicPricingApiApplicationTests {
 
 	@Test
